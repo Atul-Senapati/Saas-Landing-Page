@@ -1,0 +1,27 @@
+.loaders {
+  position: relative;
+  width: 80px;
+  height: 80px;
+}
+
+.loaders:before,
+.loaders:after {
+  content: "";
+  border-radius: 50%;
+  position: absolute;
+  inset: 0;
+  box-shadow: 0 0 10px 2px rgba(0, 0, 0, 0.3) inset;
+}
+.loaders:after {
+  box-shadow: 0 2px 0 #ea580c inset;
+  animation: rotate 1s linear infinite;
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(0);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
