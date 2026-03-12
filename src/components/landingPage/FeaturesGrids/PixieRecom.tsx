@@ -9,7 +9,7 @@ const Opportunities = () => {
     >
       {/* Title */}
       <div className="flex justify-between items-center mb-6">
-        <h2 className="text-lg font-semibold">Pixie Model Insights</h2>
+        <h2 className="text-lg font-semibold">Revio Model Insights</h2>
         <div className="h-1 w-12 bg-gray-500 rounded-full"></div>
       </div>
 

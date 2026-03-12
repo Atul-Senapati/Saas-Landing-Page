@@ -35,7 +35,7 @@ const SignUpPage = () => {
       <LoginLamp />
       <div className="justify-center items-center flex flex-col gap-2">
         <Image
-          src={"/login/PIXIE_font.png"}
+          src={"/login/Revio_font.png"}
           alt="logo"
           width={300}
           height={200}

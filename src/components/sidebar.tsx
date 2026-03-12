@@ -100,11 +100,11 @@ const SidebarItem = ({ icon, text, active, url, param }: any) => {
   let projectName = param.get("projectName") as string;
   let sessionName = param.get("sessionName") as string;
 
-  const { pixieModalProgress, setPixieModalProgress } = useDashboardContext();
+  const { RevioModalProgress, setRevioModalProgress } = useDashboardContext();
 
   useEffect(() => {
-    setPixieModalProgress(pixieModalProgress);
-  }, [pixieModalProgress]);
+    setRevioModalProgress(RevioModalProgress);
+  }, [RevioModalProgress]);
 
   // const res = {
   //   s1: "yes",
@@ -131,7 +131,7 @@ const SidebarItem = ({ icon, text, active, url, param }: any) => {
     query: {
       projectName: projectName,
       sessionName: sessionName,
-      modelStatus: JSON.stringify(pixieModalProgress),
+      modelStatus: JSON.stringify(RevioModalProgress),
     },
   };
 

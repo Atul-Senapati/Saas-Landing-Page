@@ -27,7 +27,7 @@ export default function LandingPage() {
   `;
   return (
     <ReactLenis root>
-      <div className="overflow-y-auto h-fit overflow-x-hidden bg-slate-100 font-poppins -ml-16">
+      <div className="overflow-x-hidden bg-slate-100 font-poppins -ml-16">
         <style>{customScrollbarStyles}</style>
         <TopNavbar />
         <HeroSection />

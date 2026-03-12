@@ -9,14 +9,14 @@ const FAQ = () => {
 
   const faqs = [
     {
-      question: "What makes Pixie different from other tools?",
+      question: "What makes Revio different from other tools?",
       answer:
-        "Pixie stands out with its AI-powered automation and intuitive design, optimizing your CRM management effortlessly.",
+        "Revio stands out with its AI-powered automation and intuitive design, optimizing your CRM management effortlessly.",
     },
     {
       question: "What is the project turnaround time?",
       answer:
-        "Pixie stands out with its AI-powered automation and intuitive design, optimizing your CRM management effortlessly.",
+        "Revio stands out with its AI-powered automation and intuitive design, optimizing your CRM management effortlessly.",
     },
     {
       question: "How do I start a project?",
@@ -33,7 +33,7 @@ const FAQ = () => {
         "Absolutely, you can change your subscription plan anytime from your account settings.",
     },
     {
-      question: "How secure is my data with Pixie?",
+      question: "How secure is my data with Revio?",
       answer:
         "We prioritize security with advanced encryption and regular audits to keep your data safe.",
     },

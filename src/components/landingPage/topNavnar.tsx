@@ -6,14 +6,14 @@ export function TopNavbar() {
     <div className="flex items-center justify-between py-5 px-5 text-black">
       <Link href="/" className="flex items-center gap-2">
         <Image
-          src="/sidebar/logo.svg"
+          src="/sidebar/logo.png"
           height={20}
           width={20}
           alt="Logo"
           className="size-10"
         />
-        <h3 className="text-3xl font-semibold">
-          PIXIE<span className="text-blue-500 ">.</span>
+        <h3 className="text-3xl font-semibold uppercase">
+          Revio AI<span className="text-blue-500 ">.</span>
         </h3>
       </Link>
 

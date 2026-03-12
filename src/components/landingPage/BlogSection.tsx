@@ -69,22 +69,22 @@ const blogData = [
 
 const BlogSection = () => {
   return (
-    <div className="bg-slate-900 text-white py-16 px-4">
-      <div className="container mx-auto max-w-screen-2xl w-10/12 md:w-3/4 ">
+    <section className="relative isolate bg-slate-900 text-slate-100 py-16 lg:py-20 px-4">
+      <div className="container mx-auto max-w-screen-2xl w-10/12 md:w-3/4">
         {/* Section Title */}
         <motion.div
           variants={variants.staggerContainer}
           initial="start"
           whileInView="end"
           viewport={{ once: true }}
-          className="text-center mb-12"
+          className="text-center mb-14"
         >
           <motion.h2
             variants={variants.fadeInUp}
             initial="start"
             whileInView="end"
             viewport={{ once: true }}
-            className="text-4xl font-bold mb-4"
+            className="text-4xl lg:text-5xl font-bold mb-4 tracking-tight"
           >
             Explore Our Top <GradientText text="Insights" />
           </motion.h2>
@@ -93,7 +93,7 @@ const BlogSection = () => {
             initial="start"
             whileInView="end"
             viewport={{ once: true }}
-            className="text-slate-400 text-lg"
+            className="text-slate-400 text-lg max-w-2xl mx-auto"
           >
             Discover valuable insights in our top blogs, where we dive into the
             latest trends and strategies for optimizing your CRM experience.
@@ -106,82 +106,55 @@ const BlogSection = () => {
           initial="start"
           whileInView="end"
           viewport={{ once: true }}
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8"
         >
           {blogData.map((blog) => (
-            <motion.div
+            <motion.article
               variants={variants.fadeInUp}
               initial="start"
               whileInView="end"
               viewport={{ once: true }}
               key={blog.id}
-              className="group bg-gradient-to-tr from-slate-800 to-slate-950 opacity-90 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300"
+              className="group relative flex flex-col bg-slate-800/80 backdrop-blur-sm rounded-2xl overflow-hidden border border-slate-700/50 shadow-xl hover:shadow-2xl hover:border-slate-600/60 hover:-translate-y-1 transition-all duration-300"
             >
               {/* Blog Image */}
-              <motion.div
-                // variants={variants.fadeInUp}
-                // initial="start"
-                // whileInView="end"
-                // viewport={{ once: true }}
-                className="relative w-full h-48"
-              >
+              <div className="relative w-full h-52 overflow-hidden">
                 <Image
                   src={blog.image}
                   alt={blog.title}
-                  layout="fill"
-                  objectFit="cover"
-                  quality={50}
-                  className="rounded-t-2xl  group-hover:scale-105 transition-transform delay-300 ease-in-out"
+                  fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  quality={60}
+                  className="object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
                 />
-              </motion.div>
-              {/* Blog Content */}
-              <div className="p-6">
-                <motion.p
-                  variants={variants.fadeInUp}
-                  initial="start"
-                  whileInView="end"
-                  viewport={{ once: true }}
-                  className="text-slate-400 text-xs mb-2"
-                >
-                  {blog.date} • {blog.readTime}
-                </motion.p>
-                <motion.h3
-                  variants={variants.fadeInUp}
-                  initial="start"
-                  whileInView="end"
-                  viewport={{ once: true }}
-                  className="text-md font-bold mb-2"
-                >
-                  {blog.title}
-                </motion.h3>
-                <motion.p
-                  variants={variants.fadeInUp}
-                  initial="start"
-                  whileInView="end"
-                  viewport={{ once: true }}
-                  className="text-slate-400 mb-4 text-xs"
-                >
-                  {blog.description}
-                </motion.p>
-                <motion.div
-                  variants={variants.fadeInUp}
-                  initial="start"
-                  whileInView="end"
-                  viewport={{ once: true }}
-                >
-                  <a
-                    //   href="#"
-                    className="text-indigo-400 font-medium text-xs hover:text-indigo-300"
-                  >
-                    Read More →
-                  </a>
-                </motion.div>
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent pointer-events-none" />
+                <div className="absolute bottom-3 left-4 right-4 flex items-center gap-2 text-slate-300 text-xs">
+                  <span>{blog.date}</span>
+                  <span className="text-slate-500">·</span>
+                  <span>{blog.readTime}</span>
+                </div>
               </div>
-            </motion.div>
+              {/* Blog Content */}
+              <div className="flex flex-1 flex-col p-5 lg:p-6">
+                <h3 className="text-lg font-semibold text-slate-100 mb-2 line-clamp-2 group-hover:text-white transition-colors">
+                  {blog.title}
+                </h3>
+                <p className="text-slate-400 text-sm leading-relaxed line-clamp-3 flex-1 mb-4">
+                  {blog.description}
+                </p>
+                <a
+                  href="#"
+                  className="inline-flex items-center gap-1.5 text-sm font-medium text-teal-400 hover:text-teal-300 transition-colors w-fit"
+                >
+                  Read More
+                  <span className="group-hover:translate-x-0.5 transition-transform" aria-hidden>→</span>
+                </a>
+              </div>
+            </motion.article>
           ))}
         </motion.div>
       </div>
-    </div>
+    </section>
   );
 };
 

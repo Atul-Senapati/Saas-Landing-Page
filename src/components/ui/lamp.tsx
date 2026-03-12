@@ -22,7 +22,7 @@ export function LoginLamp() {
           {" "}
           <Lottie animationData={animationData} />
         </div>
-        {/* <div className="mt-10 text-6xl">PIXIE</div> */}
+        {/* <div className="mt-10 text-6xl">Revio</div> */}
       </motion.h1>
     </LampContainer>
   );
@@ -137,7 +137,7 @@ export const LampContainer = ({
 //         }}
 //         className="mt-4 bg-gradient-to-br from-slate-300 to-slate-500 py-4 bg-clip-text text-center text-4xl font-medium tracking-tight text-transparent md:text-5xl"
 //       >
-//         PIXIE
+//         Revio
 //       </motion.h1>
 //     </LampContainer>
 //   );

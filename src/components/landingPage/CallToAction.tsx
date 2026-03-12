@@ -21,7 +21,7 @@ const CallToAction = () => {
           viewport={{ once: true }}
           className="text-3xl md:text-4xl font-bold leading-tight mb-4"
         >
-          Your turn to power your store with Pixie—{" "}
+          Your turn to power your store with Revio—{" "}
           <GradientText text="No Code Required!" />
         </motion.h1>
         {/* Subtext */}

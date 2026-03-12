@@ -8,7 +8,7 @@ const Footer = () => {
       <div className=" py-6 container mx-auto max-w-screen-2xl w-10/12 md:w-3/4 flex flex-col md:flex-row justify-between items-center ">
         {/* Left Section */}
         <p className="text-sm text-gray-400">
-          ©Pixie 2024, All rights reserved.
+          ©Revio 2024, All rights reserved.
         </p>
 
         {/* Center Section */}

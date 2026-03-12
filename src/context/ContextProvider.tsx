@@ -15,8 +15,8 @@ interface DashboardContextType {
     boxPlotDropDown: string;
   };
   setGlobalState: React.Dispatch<React.SetStateAction<DashboardState>>;
-  pixieModalProgress: Boolean;
-  setPixieModalProgress: React.Dispatch<React.SetStateAction<Boolean>>;
+  RevioModalProgress: Boolean;
+  setRevioModalProgress: React.Dispatch<React.SetStateAction<Boolean>>;
 }
 
 interface DashboardState {
@@ -62,7 +62,7 @@ export const DashboardContextProvider = ({
     boxPlotDropDown: "",
   });
   const param = useSearchParams();
-  const [pixieModalProgress, setPixieModalProgress] = useState<Boolean>(
+  const [RevioModalProgress, setRevioModalProgress] = useState<Boolean>(
     param?.get("modelStatus") == "true" || false
   );
 
@@ -71,8 +71,8 @@ export const DashboardContextProvider = ({
       value={{
         globalState,
         setGlobalState,
-        pixieModalProgress,
-        setPixieModalProgress,
+        RevioModalProgress,
+        setRevioModalProgress,
       }}
     >
       {children}
